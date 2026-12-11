@@ -1,4 +1,3 @@
-# SofterStrategies_LesbifriendsTravel
 # Softer Strategies × LesbiFriends Travel
 
 ### 2027 Strategic Partnerships & Evidence-Informed Growth Vision
