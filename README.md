@@ -1,6 +1,6 @@
 # Softer Strategies × LesbiFriends Travel
 
-### 2027 Strategic Partnerships & Evidence-Informed Growth Vision
+### 2027 Strategic Partnerships & Evidence-Informed Growth Vision: https://softqueerwealth-png.github.io/SofterStrategies_LesbifriendsTravel/
 
 *You've built the community. Let's build what comes next.*
 
